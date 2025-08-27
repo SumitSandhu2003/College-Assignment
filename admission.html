@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+       <body style="background-color: rgb(67, 153, 159);">
+    <h1 style="text-align: center; color: rgb(12, 227, 166);background-color: antiquewhite; font-family: 'Times New Roman', Times, serif;">Admission Form</h1>
+    <form>
+        <h3 style="background-color: rgb(211, 236, 188);">Basic Information</h3>
+       <div id="contain" style="display:inline-flex;">
+        <div id="head">
+            <label for="first">
+            First Name:</label><input id="first" type="text">
+        </div>
+        <div id="head"> <label for="second">
+            Middle Name:</label><input id="second" type="text">
+        </div>
+        <div id="head">
+            <label for="third">
+            Last Name:</label><input id="third" type="text">
+        </div>
+</div>
+
+
+        </div>
+        </div>
+         <div id="contain" style="display:flexbox; margin: 0%; padding: 0%;">
+        <div id="same">
+            <label for="roll.no">Application ID:</label>
+            <input type="text" id="roll.no" name="Roll.No" required><br>
+        </div>
+        <div id="same">
+            <label for="email">Email ID:</label>
+            <input type="email" id="email" name="Email.ID" required><br>
+        </div>
+        <div id="same">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required><br>
+        </div>
+        <div id="same">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br>
+        </div>
+        <div id="same">
+            <label for="cpassword">Confirm Password:</label>
+            <input type="password" id="cpassword" name="cpassword" required><br>
+        </div>
+
+</div>
+        </div>
+          <div id="detail">
+        <div>Branch<select>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="CIVIL">CIVIL</option>
+            </select>
+        </div>
+        
+       
+         <div id="contain3">
+        <div id="head">DOB:<input style="margin-left: 55px; width: 20%;" type="date"></div>
+        <div id="head">AADHAR:<input style="margin-left: 28px; width: 25%;" type="text" placeholder="12 Digits"></div>
+        </div>
+      
+
+        <h3 style="background-color:  rgb(211, 236, 188);;">Address</h3>
+        <div id="address"></div>
+        Address1<textarea style="width: 95%;;"></textarea><br>
+        Address2<textarea style="width: 95%;"></textarea>
+
+        </div><br><br>
+<div id="end" style="text-align: center;">
+        <button type="submit" value="Register">Register</button>
+        <button type="reset">Reset</button>
+        </div>
+    </form>
+
+</body>
+</html>
